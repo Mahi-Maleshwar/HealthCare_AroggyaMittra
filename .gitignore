@@ -1,0 +1,16 @@
+# Node
+node_modules/
+.env
+
+# React / Next
+client/node_modules/
+client/.env
+client/build/
+client/dist/
+
+# Backend
+server/node_modules/
+server/.env
+
+# Logs
+*.log
